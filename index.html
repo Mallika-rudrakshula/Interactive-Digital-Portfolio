@@ -1,0 +1,228 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>Portfolio</title>
+        <link rel="stylesheet" href="style.css">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    </head>
+    <body>
+      <!--header-->
+        <section id="navbar">
+            <div class="logo"><span style="color: darkorange;">P</span>ortfolio</div>
+        
+                <ul class="menu-bar">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">Profile</a></li>
+                    <li><a href="#profile">Journey</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            
+        </section>
+        <!--hero-->
+    <section id="home">
+        <div class="card c-card w-75 mb-3 mx-auto">
+        <div class="hero_left">
+        <br> <h4>Hey!</h4><br>
+                 <h2 style="font-family: serif;">I'm <b><sub style="font-size:35px; font-family: 'Times New Roman', Times, serif; color: darkorange; font-weight: 500;">MALLIKA RUDRAKSHULA</sub></b></h2>   
+                 <h5><span class="rotating-text"></span></h5>
+                 <p>Learning, creating, and building meaningful solutions.</p>
+
+        <div class="btns">
+            <a href="assets/resume.pdf" target="_blank" class="btn">Download Resume</a>
+           <a href="#contact" class="btn">Contact Me</a>
+        </div> 
+        </div>
+        <div class="hero_right">
+        <a href="https://github.com/Mallika-rudrakshula" target="_blank" title="GitHub">
+          <i class="fa-brands fa-github fa-2x"></i>
+          
+        </a>
+        <a href="https://www.linkedin.com/in/leela-rudrakshula-0460a3252" target="_blank" title="LinkedIn">
+          <i class="fa-brands fa-2x fa-linkedin"></i>
+        </a>
+        <a href="mailto:rlnmallika123@gmail.com" title="Email">
+          <i class="fa-solid fa-2x fa-envelope"></i>
+        </a><a href="https://instagram.com/mallika_rudrakshula" target="_blank" title="Instagram">
+          <i class="fa-brands fa-2x fa-instagram"></i>
+
+        </a>
+ </div>
+     </div>
+</section>
+<!--about-->
+<section id="about">
+    <div class="a-left">
+   <img src="images/cartoon.jpg" alt="profile pic">
+    </div>
+    <div class="a-right">
+        <div class="a-r-head">About Me</div>
+        <div><p>I’m RUDRAKSHULA LEELA NAGA MALLIKA, an MCA graduate and aspiring Software Developer with a passion for creating clean and interactive web applications. I’m a quick learner with strong problem-solving skills and enjoy continuously expanding my knowledge to build impactful solutions.</p></div>
+        <div class="container mt-4">
+            <div class="row ">
+                <div class="col-md-4 mb-3">
+                    <div class="card my-card">
+                        <div class="card-body">
+                            <h5 class="card-title text-center">💡 Strengths</h5>
+                            <ul class="card-text"><li>Communication</li> <li>Lifelong Learner</li><li>Problem-Solving</li><li>Adaptability</li></ul>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-md-4 mb-3 ">
+                    <div class="card my-card">
+                        <div class="card-body text-center">
+                            <h5 class="card-title text-center">🎯Career Goal</h5>
+                            <p class="card-text">To grow my skills, take on challenging projects, and keep learning new things.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="card my-card">
+                        <div class="card-body">
+                            <h5 class="card-title text-center">🎶 / 📚 / 💻 Interests</h5>                     
+
+                            <ul class="card-text"><li>Coding</li> <li>Learning New Tech</li>  <li>Reading</li><li>Music</li></ul>
+
+    
+                        </div>
+                    </div>
+                 </div>
+
+            </div>
+        </div>
+        
+     </div>
+</section>
+<!--profile-->
+   <section id="profile">
+    <h2 class="j-head">My Journey</h2>
+    <!--education-->
+    <div class="edu">
+  <div class="j-img"><img src="images/education.png" alt="education"></div>
+  <div class="edu-con">
+    <h4>Education</h4>
+    <p style="text-align: left;">
+      I have completed my MCA and BSc, building a strong foundation in computer science, programming, and problem-solving. 
+      My education has helped me develop the technical and analytical skills to create efficient and scalable software solutions.
+    </p>
+    <button class="j-btns" onclick="toggleEducation( this)">Click here</button>
+  </div>
+</div>
+
+<!-- Hidden Education Cards -->
+<div id="education-details" class="edu-cards" style="display: none;">
+  <div class="edu-card">
+    <h3>MCA – Master of Computer Applications</h3>
+    <p><strong>Year:</strong> 2023–2025</p>
+    <p><strong>College:</strong> VSM College , Ramachandrapuram / Adikavi Nannaya University</p>
+  </div>
+  <div class="edu-card">
+    <h3>BSc – Bachelor of Science[MSCS]</h3>
+    <p><strong>Year:</strong> 2020–2023</p>
+    <p><strong>College:</strong>Vignan Institute Of Science And Arts,Mandapeta /Adikavi Nannaya University</p>
+  </div>
+</div>
+<!--skills-->
+ <div class="skills">
+   <div class="skill-left"></div>
+  <div class="skill-right">
+    <div class="j-img"><img src="images/skills.jpg" alt="skills"></div>
+    <div class="skill-con">
+      <h4>Skills</h4>
+      <p style="text-align: left;">These are the technical skills I have developed through learning and practice. They help me build efficient and maintainable projects</p>
+      <button class="j-btns" onclick="toggleSkills(this)">Click here</button>
+    </div>
+  </div>
+</div>
+
+<!-- Hidden Skills -->
+<div id="skills-details" class="skill-cards" style="display: none;">
+  <div class="skill-card">Java</div>
+  <div class="skill-card">HTML</div>
+  <div class="skill-card">CSS</div>
+  <div class="skill-card">SQL</div>
+  <div class="skill-card">Git</div>
+</div>
+ <div class="project">
+  <div class="j-img"><img src="images/gpt.jpeg" alt="projects"></div>
+  <div class="project-con">
+    <h4>Projects</h4>
+    <p style="text-align: left;">Take a look at some of the projects I’ve created, where I applied my skills to build practical and innovative solutions.</p> 
+    <button class="j-btns" onclick="toggleProjects(this)">Click here</button>
+  </div>
+</div>
+
+<!-- Hidden Project Cards -->
+<div id="project-details" class="project-cards" style="display: none;">
+  <div class="project-card">
+    <h3>Smart City Management System</h3>
+    <p>Java-based project to manage city services efficiently.</p>
+  </div>
+  <div class="project-card">
+    <h3>Portfolio Website</h3>
+    <p>Personal portfolio built using HTML, CSS, and JavaScript.</p>
+  </div>
+</div>
+     
+   </section>
+ <!--contact-->
+   <section id="contact">
+  
+  <div class="contact-body">
+    
+    <!-- Left: Contact Form -->
+    <div class="contact-left">
+      <form class="c-form" action="https://formspree.io/f/manpnoqr"  method="post" >
+        <div class="mb-3">
+          <input type="text" name="name"class="form-control" placeholder="Your Name" required>
+        </div>
+        <div class="mb-3">
+          <input type="email" name="email" class="form-control" placeholder="Your Email" required>
+        </div>
+        <div class="mb-3">
+          <input type="text" name="Subject" class="form-control" placeholder="Subject" required>
+        </div>
+        <div class="mb-3">
+          <textarea class="form-control" name="Your Message" rows="5" required></textarea>
+        </div>
+        <div>
+          <button type="submit" class="send-btn">Send Message</button>
+        </div>
+      </form>
+    </div>
+    
+    <!-- Right: Contact Info -->
+    <div class="contact-right">
+      <h3 class="c-head">Contact Me</h3>
+      <p>Feel free to reach out!</p>
+      <div class="c-i-text">
+        <a href="mailto:rlnmallika123@gmail.com"><i class="fa-solid fa-envelope"></i> rlnmallika123@gmail.com</a>
+      
+      </div>
+      <div class="c-icons">
+        <a href="https://github.com/Mallika-rudrakshula" target="_blank"><i class="fa-brands fa-github"></i></a>
+        <a href="http://www.linkedin.com/in/leela-rudrakshula-0460a3252" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://instagram.com/mallika_rudrakshula" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+        <a href="mailto:rlnmallika123@gmail.com" target="_blank"><i class="fa-solid fa-envelope"></i></a>
+        <a href="tel:+919676748046"><i class="fa-solid fa-phone"></i></a>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!--footer-->
+  <footer>
+  <p>© 2025 Mallika| Made with ❤️ by Me</p>
+  <div class="footer-icons">
+    <a href=https://github.com/Mallika-rudrakshula target="_blank"><i class="fa-brands fa-github"></i></a>
+    <a href="http://www.linkedin.com/in/leela-rudrakshula-0460a3252" target="_blank"><i class="fa-brands fa-linkedin" ></i></a>
+  </div>
+</footer>
+
+    <script src="script.js"></script>
+    </body>
+</html>
+
